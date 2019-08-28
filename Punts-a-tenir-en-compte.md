@@ -1,0 +1,2 @@
+- Els usuaris sempre s'han de loggejar per usar l'aplicació.
+- Les baralles han de ser acceptades per nosaltres quan un usuari les insereixi.
